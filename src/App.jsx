@@ -17,7 +17,7 @@ export default function App() {
       </nav>
       <main className="p-6">
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Home YAYYAYAYAY />} />
           <Route path="/about" element={<About />} />
         </Routes>
       </main>
