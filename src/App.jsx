@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 
 function Home() {
-  return <h1 className="text-3xl font-bold text-teal-600">Home page</h1>
+  return <h1 className="text-3xl font-bold text-teal-600">Home page YAYYAYAYAY</h1>
 }
 
 function About() {
@@ -17,7 +17,7 @@ export default function App() {
       </nav>
       <main className="p-6">
         <Routes>
-          <Route path="/" element={<Home YAYYAYAYAY />} />
+          <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
         </Routes>
       </main>
